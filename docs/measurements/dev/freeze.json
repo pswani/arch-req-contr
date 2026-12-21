@@ -1,0 +1,34 @@
+{
+  "key": "ac9c16e70fbd285b003f8aa2204b86cf702303c44bae71b475e6ae9eb2f6277e",
+  "models": {
+    "llm": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "embedding": "1b226e2802dbb772b5fc32a58f103ca1804ef7501331012de126ab22f67475ef",
+    "ollama": "0.32.7"
+  },
+  "settings": {
+    "num_ctx": 4096,
+    "num_predict": 160,
+    "temperature": 0,
+    "seed": 42,
+    "python": "3.12.12",
+    "prompts": "c13af1519ae1000d836f838f7a02272ccdeebccc9b97795195a0afba630ac91a",
+    "packages": {
+      "langgraph": "1.3.3",
+      "langchain-core": "1.9.5",
+      "langchain-ollama": "1.2.0",
+      "neo4j": "6.4.1",
+      "z3-solver": "5.5.0.0",
+      "streamlit": "1.68.0",
+      "pydantic": "2.14.4"
+    },
+    "database": {
+      "versions": [
+        "5.26.12"
+      ],
+      "edition": "community"
+    }
+  },
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "repeat": 1,
+  "split": "dev"
+}

@@ -1,0 +1,20 @@
+[project]
+name = "requirements-detective"
+version = "1.0.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "streamlit>=1.49,<2", "neo4j>=5.26,<7", "langchain-core>=1,<2",
+  "langgraph>=1,<2", "langchain-ollama>=1,<2", "z3-solver>=4.14",
+  "pydantic>=2.10,<3", "python-dotenv>=1", "psutil>=6", "httpx>=0.28"
+]
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.11"]
+[tool.pytest.ini_options]
+pythonpath = ["."]
+markers = ["live: requires local Neo4j and Ollama", "graph: requires local Neo4j"]
+addopts = "-m 'not live and not graph'"
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4","E7","E9","F","I"]

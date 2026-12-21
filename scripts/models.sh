@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+export OLLAMA_HOST=127.0.0.1:11435 OLLAMA_NO_CLOUD=1 OLLAMA_NUM_PARALLEL=1 OLLAMA_MAX_LOADED_MODELS=2
+exec ollama serve

@@ -1,0 +1,11 @@
+name: Local logic
+on: [push, pull_request]
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      - run: uv run --frozen pytest -q
+      - run: uv run --frozen ruff check .

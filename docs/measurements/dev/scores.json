@@ -1,0 +1,349 @@
+{
+  "A": {
+    "counts": {
+      "fn": 6,
+      "top5": 11,
+      "final": 11,
+      "uncertain_correct": 2,
+      "empty": 1,
+      "quotes": 37,
+      "valid": 37,
+      "tokens": 2499,
+      "correct": 2,
+      "fallback": 0,
+      "tn": 6
+    },
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "median": 1.4392069789901143,
+    "p95": 2.2117586669919547,
+    "confusion": {
+      "conflict": {
+        "conflict": 0,
+        "conditional": 0,
+        "clear": 0,
+        "clarify": 0,
+        "incomplete": 4
+      },
+      "conditional": {
+        "conflict": 0,
+        "conditional": 0,
+        "clear": 0,
+        "clarify": 0,
+        "incomplete": 2
+      },
+      "clear": {
+        "conflict": 0,
+        "conditional": 0,
+        "clear": 0,
+        "clarify": 0,
+        "incomplete": 2
+      },
+      "clarify": {
+        "conflict": 0,
+        "conditional": 0,
+        "clear": 0,
+        "clarify": 0,
+        "incomplete": 2
+      },
+      "incomplete": {
+        "conflict": 0,
+        "conditional": 0,
+        "clear": 0,
+        "clarify": 0,
+        "incomplete": 2
+      }
+    },
+    "failures": [
+      "dev-01",
+      "dev-02",
+      "dev-03",
+      "dev-04",
+      "dev-05",
+      "dev-06",
+      "dev-07",
+      "dev-08",
+      "dev-09",
+      "dev-10"
+    ],
+    "n_timings": 12,
+    "mean_prompt_tokens": 208.25
+  },
+  "B": {
+    "counts": {
+      "fn": 6,
+      "top5": 12,
+      "final": 12,
+      "uncertain_correct": 2,
+      "empty": 2,
+      "quotes": 37,
+      "valid": 37,
+      "tokens": 2520,
+      "correct": 2,
+      "fallback": 0,
+      "tn": 6
+    },
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "median": 1.3704979165049735,
+    "p95": 1.9692524159909226,
+    "confusion": {
+      "conflict": {
+        "conflict": 0,
+        "conditional": 0,
+        "clear": 0,
+        "clarify": 0,
+        "incomplete": 4
+      },
+      "conditional": {
+        "conflict": 0,
+        "conditional": 0,
+        "clear": 0,
+        "clarify": 0,
+        "incomplete": 2
+      },
+      "clear": {
+        "conflict": 0,
+        "conditional": 0,
+        "clear": 0,
+        "clarify": 0,
+        "incomplete": 2
+      },
+      "clarify": {
+        "conflict": 0,
+        "conditional": 0,
+        "clear": 0,
+        "clarify": 0,
+        "incomplete": 2
+      },
+      "incomplete": {
+        "conflict": 0,
+        "conditional": 0,
+        "clear": 0,
+        "clarify": 0,
+        "incomplete": 2
+      }
+    },
+    "failures": [
+      "dev-01",
+      "dev-02",
+      "dev-03",
+      "dev-04",
+      "dev-05",
+      "dev-06",
+      "dev-07",
+      "dev-08",
+      "dev-09",
+      "dev-10"
+    ],
+    "n_timings": 12,
+    "mean_prompt_tokens": 210.0
+  },
+  "B+": {
+    "counts": {
+      "fn": 6,
+      "top5": 12,
+      "final": 12,
+      "uncertain_correct": 2,
+      "empty": 2,
+      "quotes": 37,
+      "valid": 37,
+      "tokens": 2520,
+      "correct": 2,
+      "fallback": 0,
+      "tn": 6
+    },
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "median": 1.1928685835155193,
+    "p95": 1.7041345420002472,
+    "confusion": {
+      "conflict": {
+        "conflict": 0,
+        "conditional": 0,
+        "clear": 0,
+        "clarify": 0,
+        "incomplete": 4
+      },
+      "conditional": {
+        "conflict": 0,
+        "conditional": 0,
+        "clear": 0,
+        "clarify": 0,
+        "incomplete": 2
+      },
+      "clear": {
+        "conflict": 0,
+        "conditional": 0,
+        "clear": 0,
+        "clarify": 0,
+        "incomplete": 2
+      },
+      "clarify": {
+        "conflict": 0,
+        "conditional": 0,
+        "clear": 0,
+        "clarify": 0,
+        "incomplete": 2
+      },
+      "incomplete": {
+        "conflict": 0,
+        "conditional": 0,
+        "clear": 0,
+        "clarify": 0,
+        "incomplete": 2
+      }
+    },
+    "failures": [
+      "dev-01",
+      "dev-02",
+      "dev-03",
+      "dev-04",
+      "dev-05",
+      "dev-06",
+      "dev-07",
+      "dev-08",
+      "dev-09",
+      "dev-10"
+    ],
+    "n_timings": 12,
+    "mean_prompt_tokens": 210.0
+  },
+  "C": {
+    "counts": {
+      "fn": 6,
+      "top5": 12,
+      "final": 12,
+      "uncertain_correct": 2,
+      "empty": 0,
+      "quotes": 41,
+      "valid": 41,
+      "tokens": 2107,
+      "correct": 2,
+      "fallback": 0,
+      "tn": 6
+    },
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "median": 1.2240611044981051,
+    "p95": 1.6892456250207033,
+    "confusion": {
+      "conflict": {
+        "conflict": 0,
+        "conditional": 0,
+        "clear": 0,
+        "clarify": 0,
+        "incomplete": 4
+      },
+      "conditional": {
+        "conflict": 0,
+        "conditional": 0,
+        "clear": 0,
+        "clarify": 0,
+        "incomplete": 2
+      },
+      "clear": {
+        "conflict": 0,
+        "conditional": 0,
+        "clear": 0,
+        "clarify": 0,
+        "incomplete": 2
+      },
+      "clarify": {
+        "conflict": 0,
+        "conditional": 0,
+        "clear": 0,
+        "clarify": 0,
+        "incomplete": 2
+      },
+      "incomplete": {
+        "conflict": 0,
+        "conditional": 0,
+        "clear": 0,
+        "clarify": 0,
+        "incomplete": 2
+      }
+    },
+    "failures": [
+      "dev-01",
+      "dev-02",
+      "dev-03",
+      "dev-04",
+      "dev-05",
+      "dev-06",
+      "dev-07",
+      "dev-08",
+      "dev-09",
+      "dev-10"
+    ],
+    "n_timings": 12,
+    "mean_prompt_tokens": 175.58333333333334
+  },
+  "D": {
+    "counts": {
+      "tp": 5,
+      "top5": 12,
+      "final": 12,
+      "uncertain_correct": 4,
+      "empty": 0,
+      "quotes": 32,
+      "valid": 32,
+      "tokens": 1319,
+      "correct": 11,
+      "fallback": 3,
+      "fn": 1,
+      "tn": 6
+    },
+    "precision": 1.0,
+    "recall": 0.8333333333333334,
+    "f1": 0.9090909090909091,
+    "median": 0.9277538749738596,
+    "p95": 2.0475505420472473,
+    "confusion": {
+      "conflict": {
+        "conflict": 3,
+        "conditional": 0,
+        "clear": 0,
+        "clarify": 1,
+        "incomplete": 0
+      },
+      "conditional": {
+        "conflict": 0,
+        "conditional": 2,
+        "clear": 0,
+        "clarify": 0,
+        "incomplete": 0
+      },
+      "clear": {
+        "conflict": 0,
+        "conditional": 0,
+        "clear": 2,
+        "clarify": 0,
+        "incomplete": 0
+      },
+      "clarify": {
+        "conflict": 0,
+        "conditional": 0,
+        "clear": 0,
+        "clarify": 2,
+        "incomplete": 0
+      },
+      "incomplete": {
+        "conflict": 0,
+        "conditional": 0,
+        "clear": 0,
+        "clarify": 0,
+        "incomplete": 2
+      }
+    },
+    "failures": [
+      "dev-02"
+    ],
+    "n_timings": 12,
+    "mean_prompt_tokens": 109.91666666666667
+  }
+}

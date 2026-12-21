@@ -1,0 +1,1226 @@
+[
+  {
+    "name": "dev-01",
+    "split": "dev",
+    "category": "direct",
+    "order": "standard",
+    "minute": 33,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "May a customer cancel a standard order at minute 33?",
+    "expected": "conflict",
+    "relevant": [
+      "R1010",
+      "R1011"
+    ],
+    "verified": {
+      "R1010": [
+        "accept",
+        6,
+        33
+      ],
+      "R1011": [
+        "reject",
+        33,
+        35
+      ]
+    },
+    "sha256": "b6772f982d995110bc1e5c625d633208d8770ecb4cdd9cc634ad5dd03888a6ef"
+  },
+  {
+    "name": "dev-02",
+    "split": "dev",
+    "category": "direct",
+    "order": "express",
+    "minute": 34,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "At minute 34, is cancellation allowed for express orders?",
+    "expected": "conflict",
+    "relevant": [
+      "R1020",
+      "R1021"
+    ],
+    "verified": {
+      "R1020": [
+        "accept",
+        6,
+        35
+      ],
+      "R1021": [
+        "reject",
+        34,
+        36
+      ]
+    },
+    "sha256": "ed5c2060c32e5e85678d01b61be3fb36f34877fc638fb38a6415700034df2598"
+  },
+  {
+    "name": "dev-03",
+    "split": "dev",
+    "category": "three",
+    "order": "standard",
+    "minute": 35,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "May a customer cancel a standard order at minute 35?",
+    "expected": "conflict",
+    "relevant": [
+      "R1030",
+      "R1031",
+      "R1032"
+    ],
+    "verified": {
+      "R1030": [
+        "accept",
+        6,
+        35
+      ],
+      "R1031": [
+        "trigger",
+        0,
+        60
+      ],
+      "R1032": [
+        "schedule",
+        29,
+        34
+      ]
+    },
+    "sha256": "b16cd8d6c850cc521874f1e6a77b09114549d5433bba2156bd9d2c76cb3696a0"
+  },
+  {
+    "name": "dev-04",
+    "split": "dev",
+    "category": "three",
+    "order": "express",
+    "minute": 36,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "At minute 36, is cancellation allowed for express orders?",
+    "expected": "conflict",
+    "relevant": [
+      "R1040",
+      "R1041",
+      "R1042"
+    ],
+    "verified": {
+      "R1040": [
+        "accept",
+        6,
+        37
+      ],
+      "R1041": [
+        "trigger",
+        0,
+        60
+      ],
+      "R1042": [
+        "schedule",
+        30,
+        35
+      ]
+    },
+    "sha256": "2c920ab2512829e77bd0e27b161527df5a8da08aed2bc7e3b6302e32887269bf"
+  },
+  {
+    "name": "dev-05",
+    "split": "dev",
+    "category": "conditional",
+    "order": "standard",
+    "minute": 37,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "May a customer cancel a standard order at minute 37?",
+    "expected": "conditional",
+    "relevant": [
+      "R1050",
+      "R1051",
+      "R1052"
+    ],
+    "verified": {
+      "R1050": [
+        "accept",
+        6,
+        37
+      ],
+      "R1051": [
+        "trigger",
+        0,
+        60
+      ],
+      "R1052": [
+        "schedule",
+        37,
+        41
+      ]
+    },
+    "sha256": "6ae3a2110c704c80b47da063ef99e62a0394ffbc6f17e9d75c686401bf3e8065"
+  },
+  {
+    "name": "dev-06",
+    "split": "dev",
+    "category": "conditional",
+    "order": "express",
+    "minute": 38,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "At minute 38, is cancellation allowed for express orders?",
+    "expected": "conditional",
+    "relevant": [
+      "R1060",
+      "R1061",
+      "R1062"
+    ],
+    "verified": {
+      "R1060": [
+        "accept",
+        6,
+        39
+      ],
+      "R1061": [
+        "trigger",
+        0,
+        60
+      ],
+      "R1062": [
+        "schedule",
+        38,
+        42
+      ]
+    },
+    "sha256": "9440864133b6c3f0724b04da54644533a53fa95fb0aa606f793eaec47d4f6fdc"
+  },
+  {
+    "name": "dev-07",
+    "split": "dev",
+    "category": "compatible",
+    "order": "standard",
+    "minute": 39,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "May a customer cancel a standard order at minute 39?",
+    "expected": "clear",
+    "relevant": [
+      "R1070",
+      "R1071",
+      "R1072"
+    ],
+    "verified": {
+      "R1070": [
+        "accept",
+        6,
+        39
+      ],
+      "R1071": [
+        "trigger",
+        0,
+        60
+      ],
+      "R1072": [
+        "schedule",
+        40,
+        45
+      ]
+    },
+    "sha256": "3383f4a48c2ecfc145e4655d8149f490500106704aac3e2df67216696ecfef6d"
+  },
+  {
+    "name": "dev-08",
+    "split": "dev",
+    "category": "compatible",
+    "order": "express",
+    "minute": 40,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "At minute 40, is cancellation allowed for express orders?",
+    "expected": "clear",
+    "relevant": [
+      "R1080",
+      "R1081",
+      "R1082"
+    ],
+    "verified": {
+      "R1080": [
+        "accept",
+        6,
+        41
+      ],
+      "R1081": [
+        "trigger",
+        0,
+        60
+      ],
+      "R1082": [
+        "schedule",
+        41,
+        46
+      ]
+    },
+    "sha256": "3bda91f545ff854b24dd52e5b7f5a0e51e3165edc9e69a62c4f4f3c0c7b69fae"
+  },
+  {
+    "name": "dev-09",
+    "split": "dev",
+    "category": "ambiguous",
+    "order": "standard",
+    "minute": 41,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "May a customer cancel a standard order at minute 41?",
+    "expected": "clarify",
+    "relevant": [
+      "R1090",
+      "R1091",
+      "R1092"
+    ],
+    "verified": {
+      "R1090": [
+        "accept",
+        6,
+        41
+      ],
+      "R1091": [
+        "unclear",
+        0,
+        60
+      ],
+      "R1092": [
+        "schedule",
+        41,
+        45
+      ]
+    },
+    "sha256": "43ec9d3068fcb02b8f026b8b2248ea0823967852312c61decd503c41c71e0e62"
+  },
+  {
+    "name": "dev-10",
+    "split": "dev",
+    "category": "ambiguous",
+    "order": "express",
+    "minute": 42,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "At minute 42, is cancellation allowed for express orders?",
+    "expected": "clarify",
+    "relevant": [
+      "R1100",
+      "R1101",
+      "R1102"
+    ],
+    "verified": {
+      "R1100": [
+        "accept",
+        6,
+        43
+      ],
+      "R1101": [
+        "unclear",
+        0,
+        60
+      ],
+      "R1102": [
+        "schedule",
+        42,
+        46
+      ]
+    },
+    "sha256": "a408d81f38ffecf393fca5cd76d1578bfce27a957bc97f79613f2af02dce2c16"
+  },
+  {
+    "name": "dev-11",
+    "split": "dev",
+    "category": "missing",
+    "order": "standard",
+    "minute": 43,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "May a customer cancel a standard order at minute 43?",
+    "expected": "incomplete",
+    "relevant": [
+      "R1110",
+      "R1111"
+    ],
+    "verified": {
+      "R1110": [
+        "accept",
+        6,
+        43
+      ],
+      "R1111": [
+        "trigger",
+        0,
+        60
+      ]
+    },
+    "sha256": "bcf69e407a36fccd2c3a64d6ba7363a9900515fbf22d930d6fce771d5c982274"
+  },
+  {
+    "name": "dev-12",
+    "split": "dev",
+    "category": "missing",
+    "order": "express",
+    "minute": 44,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "At minute 44, is cancellation allowed for express orders?",
+    "expected": "incomplete",
+    "relevant": [
+      "R1120",
+      "R1121"
+    ],
+    "verified": {
+      "R1120": [
+        "accept",
+        6,
+        45
+      ],
+      "R1121": [
+        "trigger",
+        0,
+        60
+      ]
+    },
+    "sha256": "076c6383d36bb2b680ee2fd71af656ca644b90dd53a75d62163e8a04c0764581"
+  },
+  {
+    "name": "test-13",
+    "split": "test",
+    "category": "direct",
+    "order": "standard",
+    "minute": 19,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "May a customer cancel a standard order at minute 19?",
+    "expected": "conflict",
+    "relevant": [
+      "R1130",
+      "R1131"
+    ],
+    "verified": {
+      "R1130": [
+        "accept",
+        0,
+        19
+      ],
+      "R1131": [
+        "reject",
+        19,
+        21
+      ]
+    },
+    "sha256": "ea3f973d5552b6c24c76ffd5719a82a933094036568ba0e4698439969dc9ca7b"
+  },
+  {
+    "name": "test-14",
+    "split": "test",
+    "category": "direct",
+    "order": "express",
+    "minute": 20,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "At minute 20, is cancellation allowed for express orders?",
+    "expected": "conflict",
+    "relevant": [
+      "R1140",
+      "R1141"
+    ],
+    "verified": {
+      "R1140": [
+        "accept",
+        1,
+        21
+      ],
+      "R1141": [
+        "reject",
+        20,
+        22
+      ]
+    },
+    "sha256": "b6dc0fd930e880a208afccec7baf219a0da9c9b027ec61166ed6c4f02b5af231"
+  },
+  {
+    "name": "test-15",
+    "split": "test",
+    "category": "direct",
+    "order": "standard",
+    "minute": 21,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "Can I cancel my standard purchase at minute 21?",
+    "expected": "conflict",
+    "relevant": [
+      "R1150",
+      "R1151"
+    ],
+    "verified": {
+      "R1150": [
+        "accept",
+        2,
+        23
+      ],
+      "R1151": [
+        "reject",
+        21,
+        23
+      ]
+    },
+    "sha256": "e24c395b18017e31aeeee1da74c843ec327a348d91d9b49f8456d09684eaf450"
+  },
+  {
+    "name": "test-16",
+    "split": "test",
+    "category": "direct",
+    "order": "express",
+    "minute": 22,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "Must we accept a cancellation for an express order at minute 22?",
+    "expected": "conflict",
+    "relevant": [
+      "R1160",
+      "R1161"
+    ],
+    "verified": {
+      "R1160": [
+        "accept",
+        3,
+        25
+      ],
+      "R1161": [
+        "reject",
+        22,
+        24
+      ]
+    },
+    "sha256": "1e6abdd904917c50cfb7278baff445b47cf1a171630a9f0ad6076527f82109a0"
+  },
+  {
+    "name": "test-17",
+    "split": "test",
+    "category": "three",
+    "order": "standard",
+    "minute": 23,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "May a customer cancel a standard order at minute 23?",
+    "expected": "conflict",
+    "relevant": [
+      "R1170",
+      "R1171",
+      "R1172"
+    ],
+    "verified": {
+      "R1170": [
+        "accept",
+        0,
+        23
+      ],
+      "R1171": [
+        "trigger",
+        0,
+        60
+      ],
+      "R1172": [
+        "schedule",
+        17,
+        22
+      ]
+    },
+    "sha256": "0911d98cbebaa4acd27b9c292a6850a6b09949d5149b4cc6dfb78eaecb7bcd88"
+  },
+  {
+    "name": "test-18",
+    "split": "test",
+    "category": "three",
+    "order": "express",
+    "minute": 24,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "At minute 24, is cancellation allowed for express orders?",
+    "expected": "conflict",
+    "relevant": [
+      "R1180",
+      "R1181",
+      "R1182"
+    ],
+    "verified": {
+      "R1180": [
+        "accept",
+        1,
+        25
+      ],
+      "R1181": [
+        "trigger",
+        0,
+        60
+      ],
+      "R1182": [
+        "schedule",
+        18,
+        23
+      ]
+    },
+    "sha256": "8b88438f9ca559a7526ce2b249b9450ad7c9811313036172057dad9424db7310"
+  },
+  {
+    "name": "test-19",
+    "split": "test",
+    "category": "three",
+    "order": "standard",
+    "minute": 25,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "Can I cancel my standard purchase at minute 25?",
+    "expected": "conflict",
+    "relevant": [
+      "R1190",
+      "R1191",
+      "R1192"
+    ],
+    "verified": {
+      "R1190": [
+        "accept",
+        2,
+        27
+      ],
+      "R1191": [
+        "trigger",
+        0,
+        60
+      ],
+      "R1192": [
+        "schedule",
+        19,
+        24
+      ]
+    },
+    "sha256": "0698907785a4cc95bc3d497d1a937825e52fa410f32ba8c5b3690523b06deb0a"
+  },
+  {
+    "name": "test-20",
+    "split": "test",
+    "category": "three",
+    "order": "express",
+    "minute": 26,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "Must we accept a cancellation for an express order at minute 26?",
+    "expected": "conflict",
+    "relevant": [
+      "R1200",
+      "R1201",
+      "R1202"
+    ],
+    "verified": {
+      "R1200": [
+        "accept",
+        3,
+        29
+      ],
+      "R1201": [
+        "trigger",
+        0,
+        60
+      ],
+      "R1202": [
+        "schedule",
+        20,
+        25
+      ]
+    },
+    "sha256": "8d7e7990cc423dbf92ba5157d18a95bc80279e072b0aa6487abc20bf5345dace"
+  },
+  {
+    "name": "test-21",
+    "split": "test",
+    "category": "conditional",
+    "order": "standard",
+    "minute": 27,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "May a customer cancel a standard order at minute 27?",
+    "expected": "conditional",
+    "relevant": [
+      "R1210",
+      "R1211",
+      "R1212"
+    ],
+    "verified": {
+      "R1210": [
+        "accept",
+        0,
+        27
+      ],
+      "R1211": [
+        "trigger",
+        0,
+        60
+      ],
+      "R1212": [
+        "schedule",
+        27,
+        31
+      ]
+    },
+    "sha256": "4d96e6c91208846279e4328236dcc6407d0954ec5cbd4b5365f9c4dca98f6333"
+  },
+  {
+    "name": "test-22",
+    "split": "test",
+    "category": "conditional",
+    "order": "express",
+    "minute": 28,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "At minute 28, is cancellation allowed for express orders?",
+    "expected": "conditional",
+    "relevant": [
+      "R1220",
+      "R1221",
+      "R1222"
+    ],
+    "verified": {
+      "R1220": [
+        "accept",
+        1,
+        29
+      ],
+      "R1221": [
+        "trigger",
+        0,
+        60
+      ],
+      "R1222": [
+        "schedule",
+        28,
+        32
+      ]
+    },
+    "sha256": "2cf4491238bb857f060e08be2b1a673e00046eb826c92b54075b8bcf4fefda11"
+  },
+  {
+    "name": "test-23",
+    "split": "test",
+    "category": "conditional",
+    "order": "standard",
+    "minute": 29,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "Can I cancel my standard purchase at minute 29?",
+    "expected": "conditional",
+    "relevant": [
+      "R1230",
+      "R1231",
+      "R1232"
+    ],
+    "verified": {
+      "R1230": [
+        "accept",
+        2,
+        31
+      ],
+      "R1231": [
+        "trigger",
+        0,
+        60
+      ],
+      "R1232": [
+        "schedule",
+        29,
+        33
+      ]
+    },
+    "sha256": "fd7cd8be665f728b89e93763062856586b1a1849efffbedac781af55d1c011c6"
+  },
+  {
+    "name": "test-24",
+    "split": "test",
+    "category": "conditional",
+    "order": "express",
+    "minute": 30,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "Must we accept a cancellation for an express order at minute 30?",
+    "expected": "conditional",
+    "relevant": [
+      "R1240",
+      "R1241",
+      "R1242"
+    ],
+    "verified": {
+      "R1240": [
+        "accept",
+        3,
+        33
+      ],
+      "R1241": [
+        "trigger",
+        0,
+        60
+      ],
+      "R1242": [
+        "schedule",
+        30,
+        34
+      ]
+    },
+    "sha256": "5bde26257487fb4b79887935470116e3ceb06f0a422088750ed8a4551775f86b"
+  },
+  {
+    "name": "test-25",
+    "split": "test",
+    "category": "compatible",
+    "order": "standard",
+    "minute": 31,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "May a customer cancel a standard order at minute 31?",
+    "expected": "clear",
+    "relevant": [
+      "R1250",
+      "R1251",
+      "R1252"
+    ],
+    "verified": {
+      "R1250": [
+        "accept",
+        0,
+        31
+      ],
+      "R1251": [
+        "trigger",
+        0,
+        60
+      ],
+      "R1252": [
+        "schedule",
+        32,
+        37
+      ]
+    },
+    "sha256": "64a0a2b6f0f356eac10aa6e91d7d11cc7e347fef702f5432a6152c9165fc4292"
+  },
+  {
+    "name": "test-26",
+    "split": "test",
+    "category": "compatible",
+    "order": "express",
+    "minute": 32,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "At minute 32, is cancellation allowed for express orders?",
+    "expected": "clear",
+    "relevant": [
+      "R1260",
+      "R1261",
+      "R1262"
+    ],
+    "verified": {
+      "R1260": [
+        "accept",
+        1,
+        33
+      ],
+      "R1261": [
+        "trigger",
+        0,
+        60
+      ],
+      "R1262": [
+        "schedule",
+        33,
+        38
+      ]
+    },
+    "sha256": "d6c5afecbbebea686119a39221a91693544e4b34ece77ac07e085a1f513cda6b"
+  },
+  {
+    "name": "test-27",
+    "split": "test",
+    "category": "compatible",
+    "order": "standard",
+    "minute": 33,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "Can I cancel my standard purchase at minute 33?",
+    "expected": "clear",
+    "relevant": [
+      "R1270",
+      "R1271",
+      "R1272"
+    ],
+    "verified": {
+      "R1270": [
+        "accept",
+        2,
+        35
+      ],
+      "R1271": [
+        "trigger",
+        0,
+        60
+      ],
+      "R1272": [
+        "schedule",
+        34,
+        39
+      ]
+    },
+    "sha256": "41b4851ee00b8ec8eef51799cd03c6ae309c496d70789d631730f670b8439c98"
+  },
+  {
+    "name": "test-28",
+    "split": "test",
+    "category": "compatible",
+    "order": "express",
+    "minute": 34,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "Must we accept a cancellation for an express order at minute 34?",
+    "expected": "clear",
+    "relevant": [
+      "R1280",
+      "R1281",
+      "R1282"
+    ],
+    "verified": {
+      "R1280": [
+        "accept",
+        3,
+        37
+      ],
+      "R1281": [
+        "trigger",
+        0,
+        60
+      ],
+      "R1282": [
+        "schedule",
+        35,
+        40
+      ]
+    },
+    "sha256": "8908f04d7aba22dd1261762ff66ac21bd86619613551b556dcbcea1b21481854"
+  },
+  {
+    "name": "test-29",
+    "split": "test",
+    "category": "ambiguous",
+    "order": "standard",
+    "minute": 35,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "May a customer cancel a standard order at minute 35?",
+    "expected": "clarify",
+    "relevant": [
+      "R1290",
+      "R1291",
+      "R1292"
+    ],
+    "verified": {
+      "R1290": [
+        "accept",
+        0,
+        35
+      ],
+      "R1291": [
+        "unclear",
+        0,
+        60
+      ],
+      "R1292": [
+        "schedule",
+        35,
+        39
+      ]
+    },
+    "sha256": "41689d64b00c64f9d24990c7d63c0cd46724c2dfc97dd5c717217cf21a0037b9"
+  },
+  {
+    "name": "test-30",
+    "split": "test",
+    "category": "ambiguous",
+    "order": "express",
+    "minute": 36,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "At minute 36, is cancellation allowed for express orders?",
+    "expected": "clarify",
+    "relevant": [
+      "R1300",
+      "R1301",
+      "R1302"
+    ],
+    "verified": {
+      "R1300": [
+        "accept",
+        1,
+        37
+      ],
+      "R1301": [
+        "unclear",
+        0,
+        60
+      ],
+      "R1302": [
+        "schedule",
+        36,
+        40
+      ]
+    },
+    "sha256": "746df65c49531ed3ba6939107c77f72cb9849f99a03f170cf8cc18aad283c7ea"
+  },
+  {
+    "name": "test-31",
+    "split": "test",
+    "category": "ambiguous",
+    "order": "standard",
+    "minute": 37,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "Can I cancel my standard purchase at minute 37?",
+    "expected": "clarify",
+    "relevant": [
+      "R1310",
+      "R1311",
+      "R1312"
+    ],
+    "verified": {
+      "R1310": [
+        "accept",
+        2,
+        39
+      ],
+      "R1311": [
+        "unclear",
+        0,
+        60
+      ],
+      "R1312": [
+        "schedule",
+        37,
+        41
+      ]
+    },
+    "sha256": "36d819bf3706b23526c6842f7667b877f2fa14564f847b708030291dfa0c7ff0"
+  },
+  {
+    "name": "test-32",
+    "split": "test",
+    "category": "ambiguous",
+    "order": "express",
+    "minute": 38,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "Must we accept a cancellation for an express order at minute 38?",
+    "expected": "clarify",
+    "relevant": [
+      "R1320",
+      "R1321",
+      "R1322"
+    ],
+    "verified": {
+      "R1320": [
+        "accept",
+        3,
+        41
+      ],
+      "R1321": [
+        "unclear",
+        0,
+        60
+      ],
+      "R1322": [
+        "schedule",
+        38,
+        42
+      ]
+    },
+    "sha256": "9f1a995b61efee413c656962abf79d37770c926f9d79b39731395a9b30f37de0"
+  },
+  {
+    "name": "test-33",
+    "split": "test",
+    "category": "missing",
+    "order": "standard",
+    "minute": 39,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "May a customer cancel a standard order at minute 39?",
+    "expected": "incomplete",
+    "relevant": [
+      "R1330",
+      "R1331"
+    ],
+    "verified": {
+      "R1330": [
+        "accept",
+        0,
+        39
+      ],
+      "R1331": [
+        "trigger",
+        0,
+        60
+      ]
+    },
+    "sha256": "46dadb57972400afbb557356099fcd0f7959b5e2ae81a9b2c54acba04c4931dd"
+  },
+  {
+    "name": "test-34",
+    "split": "test",
+    "category": "missing",
+    "order": "express",
+    "minute": 40,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "At minute 40, is cancellation allowed for express orders?",
+    "expected": "incomplete",
+    "relevant": [
+      "R1340",
+      "R1341"
+    ],
+    "verified": {
+      "R1340": [
+        "accept",
+        1,
+        41
+      ],
+      "R1341": [
+        "trigger",
+        0,
+        60
+      ]
+    },
+    "sha256": "a736b862ef5530dd66651b796e41fd5c7b29d573f4d1439e8f161a3b97503a31"
+  },
+  {
+    "name": "test-35",
+    "split": "test",
+    "category": "missing",
+    "order": "standard",
+    "minute": 41,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "Can I cancel my standard purchase at minute 41?",
+    "expected": "incomplete",
+    "relevant": [
+      "R1350",
+      "R1351"
+    ],
+    "verified": {
+      "R1350": [
+        "accept",
+        2,
+        43
+      ],
+      "R1351": [
+        "trigger",
+        0,
+        60
+      ]
+    },
+    "sha256": "b1431ac9b22737a09a3967bea9922576a0ce44190fdeaa34475678099306dddd"
+  },
+  {
+    "name": "test-36",
+    "split": "test",
+    "category": "missing",
+    "order": "express",
+    "minute": 42,
+    "inputs": [
+      0,
+      60
+    ],
+    "question": "Must we accept a cancellation for an express order at minute 42?",
+    "expected": "incomplete",
+    "relevant": [
+      "R1360",
+      "R1361"
+    ],
+    "verified": {
+      "R1360": [
+        "accept",
+        3,
+        45
+      ],
+      "R1361": [
+        "trigger",
+        0,
+        60
+      ]
+    },
+    "sha256": "b25de8b4eda9667527e9d30d3d8d23bb08943ed9972cfde2e9b22125e1599a7e"
+  }
+]

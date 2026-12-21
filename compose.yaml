@@ -1,0 +1,17 @@
+name: requirements-detective
+services:
+  graph:
+    image: neo4j:5.26.12-community
+    ports:
+      - "127.0.0.1:7687:7687"
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:?Run scripts/configure.sh first}
+      NEO4J_server_http_enabled: "false"
+      NEO4J_server_memory_heap_initial__size: 512m
+      NEO4J_server_memory_heap_max__size: 1G
+      NEO4J_server_memory_pagecache_size: 256m
+      NEO4J_dbms_usage__report_enabled: "false"
+    volumes:
+      - orders:/data
+volumes:
+  orders:

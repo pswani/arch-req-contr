@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Requirements Detective · Speaker cards</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10232e;color:#f5faf9;font:clamp(18px,min(2.2vw,3.1vh),32px)/1.46 system-ui,sans-serif}
+main{max-width:34em;margin:auto;padding:0 1em 5em}
+header,nav{display:flex;align-items:center;gap:.5em;background:#10232e;z-index:1}
+header{position:sticky;top:0;padding:.7em 0;border-bottom:1px solid #38535e;font-size:.78em}
+button{color:inherit;background:#203c48;font:inherit;font-weight:550;padding:.42em .8em;border:1px solid #44626f;border-radius:.45em;cursor:pointer}
+button:disabled{opacity:.4;cursor:default}
+button:focus-visible{outline:3px solid #f5cf9f}
+button:hover:enabled,#next,#start{color:#10232e;background:#8de4cf}
+#timer{font:700 1.2em ui-monospace,monospace;margin-right:auto}#timer.late{color:#ffba88}
+article{padding-top:.65em}article span{color:#8de4cf;font:650 .66em ui-monospace,monospace;letter-spacing:.05em}
+h1{font-size:1.13em;letter-spacing:-.025em;line-height:1.19;margin:.28em 0 .6em}
+.cue{font-size:.68em;color:#d0e6ec;background:#1a3541;padding:.65em 1em;border-left:3px solid #8de4cf}
+p{margin:.68em 0}nav{position:fixed;bottom:0;left:0;right:0;justify-content:center;padding:.75em;border-top:1px solid #38535e;font-size:.76em}
+#count{padding:0 .7em;font-variant-numeric:tabular-nums}small{font-size:.61em;color:#adc7d0}
+@media(max-width:520px){main{padding-inline:.64em}h1{font-size:1em}.cue{font-size:.78em}header{font-size:.76em}}
+@media print{body{background:white;color:black;font-size:15px}nav,header,small{display:none}main{max-width:none;padding:0}article[hidden]{display:block}article{break-inside:avoid}.cue,article span{color:#183a41;background:#eee}article:nth-of-type(4),article:nth-of-type(7){break-before:page}}
+</style>
+<main>
+<header><strong id="timer">0:00 / 5:00</strong><button id="start">Start</button><button id="reset">Reset</button></header>
+<article data-start="0"><span>0:00–0:25 &nbsp; / &nbsp; TAB 1</span><h1>1. Open with the customer&#x27;s problem</h1><div class="cue">On tab 1, point to the question and click <strong>Check rules</strong>. Pause on <strong>Conflict under stated rules</strong> and <strong>6 / 6</strong>.</div><p>You placed an order ten minutes ago. The store promised thirty minutes to cancel. Should it accept your request?</p><p>I built Requirements Detective because the rules can force the store to say both yes and no. Here, all six dispatch times do exactly that.</p></article>
+<article data-start="25" hidden><span>0:25–1:05 &nbsp; / &nbsp; TAB 1</span><h1>2. Follow the evidence across three files</h1><div class="cue">Open <strong>Evidence &amp; paths</strong>. Point to the three checked cards by ID, whatever their display order. On R205, expand <strong>Open saved passage</strong> and point to line 8. Collapse it, scroll to <strong>Trace relationships from</strong>, choose <strong>R101</strong> and show the longest path.</div><p>The sample has thirty requirements across three files. Sales rule R101 says to accept cancellation through minute thirty. Returns rule R319 says to reject it at or after scheduled dispatch. And here’s the shipping rule, R205. It puts dispatch between zero and five minutes.</p><p>Notice that the shipping clause never mentions cancellation. Neo4j connects the first two rules through cancellation, then follows scheduled dispatch to the shipping deadline. That explains why this clause belongs in the review.</p></article>
+<article data-start="65" hidden><span>1:05–1:40 &nbsp; / &nbsp; TAB 1</span><h1>3. Explain why two rules are never enough</h1><div class="cue">Open <strong>Replay scenario</strong>. Leave the request at <strong>10</strong>. Point to <strong>R101 · accept</strong>, <strong>R205 · allowed</strong>, <strong>R319 · reject</strong>, then <strong>Irreducible conflict set</strong>. Explain the removals aloud. There is no delete button here.</div><p>Here’s the surprising part. Every pair of rules can work. Without the promise, the store can reject. Without the ban, it can accept. Without the shipping deadline, dispatch could happen at minute eleven, after the customer asks to cancel.</p><p>Z3 checks that by removing each constraint in turn. When all three apply, there’s no decision that satisfies them together.</p></article>
+<article data-start="100" hidden><span>1:40–2:10 &nbsp; / &nbsp; TAB 1</span><h1>4. Let the viewer challenge the finding</h1><div class="cue">Move the <strong>Request minute from placement</strong> slider to <strong>3</strong>. Point to the red and teal segments and the failing and passing examples. Then move to <strong>31</strong>. Keep the same revision selected.</div><p>What if the customer asks earlier, at minute three? Dispatch at zero creates a conflict. Dispatch at four still lets us accept. That’s a conditional conflict. It depends on the schedule.</p><p>At minute thirty-one, the promise has expired. Under the original shipping schedule, rejection now works. Only the request time changed.</p></article>
+<article data-start="130" hidden><span>2:10–2:55 &nbsp; / &nbsp; TAB 2</span><h1>5. Test the first proposed fix</h1><div class="cue">Switch to tab 2. In <strong>Proposed wording</strong>, select all and paste the first replacement. Click outside the field to enable <strong>Create copy and compare</strong>, then click it. Speak while both scans run.</div><p>Let’s test a fix. I’m changing only the shipping rule in a private copy. The earliest dispatch is now minute thirty. The original stays available.</p><p>The app checks every request minute from zero through sixty in both versions. A local language model proposes a reading, a parser checks it against the text, and the solver tests the allowed decisions.</p><div class="cue">At <strong>Comparison saved</strong>, point to <strong>CHANGED · standard</strong> and <strong>30–30 Conditional conflict</strong>. Click <strong>Select private copy → Investigate</strong>. Use a standard starting rule, open <strong>Replay scenario</strong> and set the request to <strong>30</strong>.</div><p>One case survives. At exactly thirty, sales still says yes, and dispatch at thirty already means no.</p></article>
+<article data-start="175" hidden><span>2:55–3:25 &nbsp; / &nbsp; TAB 3</span><h1>6. Show what one more minute costs</h1><div class="cue">Switch to tab 3. Keep the request at <strong>30</strong>. Point to <strong>Passing dispatch 31</strong> and <strong>Action accept</strong>. Focus the slider and press the right arrow once to check request <strong>31</strong>. Point to <strong>Action reject</strong> at dispatch 31. The action is for the displayed passing example.</div><p>I prepared a second copy with dispatch starting at thirty-one. At the same request minute, thirty, acceptance now works for every permitted schedule.</p><p>Move the request to thirty-one. If dispatch is also at thirty-one, rejection works. The conflict is gone, but we’ve given up fast dispatch. That’s a trade-off for the product owner.</p></article>
+<article data-start="205" hidden><span>3:25–3:50 &nbsp; / &nbsp; TAB 1</span><h1>7. Show the decision record and uncertainty</h1><div class="cue">Return to tab 1. The saved finding still concerns minute ten, even if the replay slider moved. Open <strong>Decision &amp; export</strong>, point to <strong>accepted</strong>, <strong>Rationale</strong>, <strong>Download Markdown</strong> and <strong>Download JSON</strong>. Scroll up, replace the question with <strong>Can I cancel?</strong> and click <strong>Check rules</strong>. Leave <strong>From question</strong> and the minute blank.</div><p>I can accept a finding and export its evidence. Choosing a remedy is a separate decision.</p><p>What if I leave out the order type? The app asks me to choose. Standard and express orders have different rules.</p></article>
+<article data-start="230" hidden><span>3:50–4:30 &nbsp; / &nbsp; TAB 4</span><h1>8. Show the measured comparison</h1><div class="cue">Switch to tab 4. Point to <strong>B</strong>, <strong>C</strong> and <strong>B+</strong> as you discuss retrieval. Then point to <strong>D</strong> and the missed target. Keep the screen still.</div><p>I tested twenty-four held-out questions. Hybrid search found every required clause in twenty-three cases. Following the graph recovered the last one. A longer hybrid list did too, so this experiment doesn’t prove the graph was uniquely better.</p><p>The model-only approaches missed every positive. With validation and Z3, the app caught eight of twelve conflicts, with no false alarms. My target was ten. The four missed conflicts involved negation, where the model and parser disagreed.</p></article>
+<article data-start="270" hidden><span>4:30–4:45 &nbsp; / &nbsp; TAB 4</span><h1>9. Close with ownership and the next step</h1><div class="cue">Keep the results visible. Look at the camera if you use a webcam. Pause after the final sentence, then stop recording.</div><p>Codex helped with code, tests and synthetic labels. Separate arithmetic checks confirmed the solver’s counts. Human citation review is pending. Next, I’d improve negation handling.</p></article>
+<small>Read the white text. Follow the shaded cues silently. The timer advances cards automatically. Pause to rehearse at your own pace.</small>
+<nav><button id="prev">← Back</button><span id="count" aria-live="polite"></span><button id="next">Next →</button></nav>
+</main>
+<script>
+const cards=[...document.querySelectorAll('article')], byId=id=>document.getElementById(id);
+let current=0,elapsed=0,started=null;
+function show(i){
+ current=Math.max(0,Math.min(cards.length-1,i));
+ cards.forEach((card,n)=>card.hidden=n!==current);
+ byId('count').textContent=(current+1)+' / '+cards.length;
+ byId('prev').disabled=current===0;
+ byId('next').disabled=current===cards.length-1;
+ window.scrollTo(0,0);
+}
+function tick(){
+ const now=performance.now();
+ if(started!==null){
+  elapsed=Math.min(300,elapsed+(now-started)/1000);
+  started=now;
+  if(current<cards.length-1 && elapsed>=Number(cards[current+1].dataset.start))show(current+1);
+  if(elapsed>=300){started=null;byId('start').textContent='Restart'}
+ }
+ byId('timer').textContent=Math.floor(elapsed/60)+':'+String(Math.floor(elapsed%60)).padStart(2,'0')+' / 5:00';
+ byId('timer').classList.toggle('late',elapsed>=285);
+}
+function jump(i){show(i);elapsed=Number(cards[current].dataset.start);if(started!==null)started=performance.now();tick()}
+byId('prev').onclick=()=>jump(current-1);byId('next').onclick=()=>jump(current+1);
+byId('reset').onclick=()=>{started=null;byId('start').textContent='Start';jump(0)};
+byId('start').onclick=()=>{
+ if(elapsed===300)jump(0);
+ started=started===null?performance.now():null;
+ byId('start').textContent=started===null?'Resume':'Pause';
+};
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')jump(current+1);if(e.key==='ArrowLeft')jump(current-1)});
+show(0);setInterval(tick,150);
+</script>
+</html>

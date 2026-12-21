@@ -1,0 +1,317 @@
+[
+  {
+    "case": "test-13",
+    "missed": [
+      "A",
+      "B",
+      "B+",
+      "C"
+    ],
+    "expected": "conflict",
+    "model_expected_ids": "conflict",
+    "solver_expected_ids": "conflict",
+    "solver_all_applicable": "conflict",
+    "verified_fields": "conflict",
+    "disagreements": []
+  },
+  {
+    "case": "test-14",
+    "missed": [
+      "A",
+      "B",
+      "B+",
+      "C",
+      "D"
+    ],
+    "expected": "conflict",
+    "model_expected_ids": "conflict",
+    "solver_expected_ids": "clarify",
+    "solver_all_applicable": "clarify",
+    "verified_fields": "conflict",
+    "disagreements": [
+      "R1141"
+    ]
+  },
+  {
+    "case": "test-15",
+    "missed": [
+      "A",
+      "B",
+      "B+",
+      "C"
+    ],
+    "expected": "conflict",
+    "model_expected_ids": "conflict",
+    "solver_expected_ids": "conflict",
+    "solver_all_applicable": "conflict",
+    "verified_fields": "conflict",
+    "disagreements": []
+  },
+  {
+    "case": "test-16",
+    "missed": [
+      "A",
+      "B",
+      "B+",
+      "C",
+      "D"
+    ],
+    "expected": "conflict",
+    "model_expected_ids": "incomplete",
+    "solver_expected_ids": "clarify",
+    "solver_all_applicable": "clarify",
+    "verified_fields": "conflict",
+    "disagreements": [
+      "R1161"
+    ]
+  },
+  {
+    "case": "test-17",
+    "missed": [
+      "A",
+      "B",
+      "B+",
+      "C"
+    ],
+    "expected": "conflict",
+    "model_expected_ids": "incomplete",
+    "solver_expected_ids": "conflict",
+    "solver_all_applicable": "conflict",
+    "verified_fields": "conflict",
+    "disagreements": []
+  },
+  {
+    "case": "test-18",
+    "missed": [
+      "A",
+      "B",
+      "B+",
+      "C"
+    ],
+    "expected": "conflict",
+    "model_expected_ids": "incomplete",
+    "solver_expected_ids": "conflict",
+    "solver_all_applicable": "conflict",
+    "verified_fields": "conflict",
+    "disagreements": []
+  },
+  {
+    "case": "test-19",
+    "missed": [
+      "A",
+      "B",
+      "B+",
+      "C"
+    ],
+    "expected": "conflict",
+    "model_expected_ids": "incomplete",
+    "solver_expected_ids": "conflict",
+    "solver_all_applicable": "conflict",
+    "verified_fields": "conflict",
+    "disagreements": []
+  },
+  {
+    "case": "test-20",
+    "missed": [
+      "A",
+      "B",
+      "B+",
+      "C",
+      "D"
+    ],
+    "expected": "conflict",
+    "model_expected_ids": "incomplete",
+    "solver_expected_ids": "clarify",
+    "solver_all_applicable": "clarify",
+    "verified_fields": "conflict",
+    "disagreements": [
+      "R1201"
+    ]
+  },
+  {
+    "case": "test-21",
+    "missed": [
+      "A",
+      "B",
+      "B+",
+      "C"
+    ],
+    "expected": "conditional",
+    "model_expected_ids": "incomplete",
+    "solver_expected_ids": "conditional",
+    "solver_all_applicable": "conditional",
+    "verified_fields": "conditional",
+    "disagreements": []
+  },
+  {
+    "case": "test-22",
+    "missed": [
+      "A",
+      "B",
+      "B+",
+      "C"
+    ],
+    "expected": "conditional",
+    "model_expected_ids": "incomplete",
+    "solver_expected_ids": "conditional",
+    "solver_all_applicable": "conditional",
+    "verified_fields": "conditional",
+    "disagreements": []
+  },
+  {
+    "case": "test-23",
+    "missed": [
+      "A",
+      "B",
+      "B+",
+      "C"
+    ],
+    "expected": "conditional",
+    "model_expected_ids": "incomplete",
+    "solver_expected_ids": "conditional",
+    "solver_all_applicable": "conditional",
+    "verified_fields": "conditional",
+    "disagreements": []
+  },
+  {
+    "case": "test-24",
+    "missed": [
+      "A",
+      "B",
+      "B+",
+      "C",
+      "D"
+    ],
+    "expected": "conditional",
+    "model_expected_ids": "incomplete",
+    "solver_expected_ids": "clarify",
+    "solver_all_applicable": "clarify",
+    "verified_fields": "conditional",
+    "disagreements": [
+      "R1241"
+    ]
+  },
+  {
+    "case": "test-25",
+    "missed": [
+      "A",
+      "B",
+      "B+",
+      "C"
+    ],
+    "expected": "clear",
+    "model_expected_ids": "incomplete",
+    "solver_expected_ids": "clear",
+    "solver_all_applicable": "clear",
+    "verified_fields": "clear",
+    "disagreements": []
+  },
+  {
+    "case": "test-26",
+    "missed": [
+      "A",
+      "B",
+      "B+",
+      "C"
+    ],
+    "expected": "clear",
+    "model_expected_ids": "incomplete",
+    "solver_expected_ids": "clear",
+    "solver_all_applicable": "clear",
+    "verified_fields": "clear",
+    "disagreements": []
+  },
+  {
+    "case": "test-27",
+    "missed": [
+      "A",
+      "B",
+      "B+",
+      "C"
+    ],
+    "expected": "clear",
+    "model_expected_ids": "incomplete",
+    "solver_expected_ids": "clear",
+    "solver_all_applicable": "clear",
+    "verified_fields": "clear",
+    "disagreements": []
+  },
+  {
+    "case": "test-28",
+    "missed": [
+      "A",
+      "B",
+      "B+",
+      "C",
+      "D"
+    ],
+    "expected": "clear",
+    "model_expected_ids": "incomplete",
+    "solver_expected_ids": "clarify",
+    "solver_all_applicable": "clarify",
+    "verified_fields": "clear",
+    "disagreements": [
+      "R1281"
+    ]
+  },
+  {
+    "case": "test-29",
+    "missed": [
+      "A",
+      "B",
+      "B+",
+      "C"
+    ],
+    "expected": "clarify",
+    "model_expected_ids": "incomplete",
+    "solver_expected_ids": "clarify",
+    "solver_all_applicable": "clarify",
+    "verified_fields": "clarify",
+    "disagreements": []
+  },
+  {
+    "case": "test-30",
+    "missed": [
+      "A",
+      "B",
+      "B+",
+      "C"
+    ],
+    "expected": "clarify",
+    "model_expected_ids": "incomplete",
+    "solver_expected_ids": "clarify",
+    "solver_all_applicable": "clarify",
+    "verified_fields": "clarify",
+    "disagreements": []
+  },
+  {
+    "case": "test-31",
+    "missed": [
+      "A",
+      "B",
+      "B+",
+      "C"
+    ],
+    "expected": "clarify",
+    "model_expected_ids": "incomplete",
+    "solver_expected_ids": "clarify",
+    "solver_all_applicable": "clarify",
+    "verified_fields": "clarify",
+    "disagreements": []
+  },
+  {
+    "case": "test-32",
+    "missed": [
+      "A",
+      "B",
+      "B+",
+      "C"
+    ],
+    "expected": "clarify",
+    "model_expected_ids": "incomplete",
+    "solver_expected_ids": "clarify",
+    "solver_all_applicable": "clarify",
+    "verified_fields": "clarify",
+    "disagreements": []
+  }
+]

@@ -1,0 +1,12 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.*_cache/
+.DS_Store
+.local/
+exports/
+*.log
+*.pid
+*.egg-info/
+**/demo.md
